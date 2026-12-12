@@ -50,8 +50,9 @@ PhD Candidate in Applied Economics · University of Minnesota · On the 2026–2
 - **"Rent Control Capitalization into Land Values: Evidence from New Jersey's New Construction Exemption"**
   - Triple-difference design on 2024 assessed values exploiting New Jersey's New Construction Exemption, which permitted newly built 4+ unit buildings to be excluded from the city's rent control ordinance.
   - I find a 4.7% land value premium concentrated in land, significant at all three legislative cutoffs (1987, 1992, 1997).
-- **"Conservation and Externalities: The Effect of Conservation Easements on Neighboring Residential Parcels"**
-  - Staggered difference-in-differences design on 550K residential parcels to estimate the trade-off between lost tax capacity from easements and the market value spillovers from those nearby easements.
+- **"Conservation Easements and Neighboring Home Values: Evidence from Hennepin County"**
+  - Stacked continuous difference-in-differences design on 62,663 single-family home sales (2006–2024), with exposure measured as easement acres divided by distance within 3 kilometers.
+  - I find that a one log point rise in exposure slows market value growth by about 1.1 to 2.1 percent, shifting a small share of the levy to the rest of the city.
 - **"Transportation Changes Land Use: How the St. Croix Bridge Shaped Accessibility, Housing Values, and Travel Behavior"**
   - IV–difference-in-differences design to estimate the impact of the St. Croix Bridge opening on access and how that access capitalizes into higher land and improvement values.
   - Written with Eric Lind at the Accessibility Observatory using in-house access data.

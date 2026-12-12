@@ -31,9 +31,11 @@ My dissertation spans a range of topics around urban land use. You can find my w
   - I find a land value premium of approximately 4.7%, significant at all three legislative cutoffs (1987, 1992, 1997), with a positive but largely mechanical effect on building (improvement) values.
   - Draft (June 2026) — [PDF]({{ '/files/rent-control-capitalization.pdf' | relative_url }})
 
-- **Conservation and Externalities: The Effect of Conservation Easements on Neighboring Residential Parcels**
-  - Staggered difference-in-differences design on 550K residential parcels to estimate the trade-off between lost tax capacity from easements and the market value spillovers from those nearby easements.
-  - Draft (May 2025) — [PDF]({{ '/files/conservation-easement-externalities.pdf' | relative_url }})
+- **Conservation Easements and Neighboring Home Values: Evidence from Hennepin County**
+  - Stacked continuous difference-in-differences design on 62,663 single-family home sales (2006–2024). Each parcel's exposure is the sum of easement acres divided by distance for every easement within 3 kilometers.
+  - I find that more exposure slows appreciation after a sale. A one log point rise in exposure slows market value growth by about 1.1 percent for parcels that gain their first exposure and by about 2.1 percent for parcels that gain more.
+  - The slower growth does not lower what the city collects. It shifts a small share of the levy from parcels near easements to the rest of the city.
+  - Draft (December 2026) — [PDF]({{ '/files/conservation-easement-externalities.pdf' | relative_url }})
 
 - **Transportation Changes Land Use: How the St. Croix Bridge Shaped Accessibility, Housing Values, and Travel Behavior**
   - IV–difference-in-differences design to estimate the impact of the St. Croix Bridge opening on access and how that access capitalizes into higher land and improvement values.
